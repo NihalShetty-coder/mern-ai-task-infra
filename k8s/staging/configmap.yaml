@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ai-task-config
+  namespace: ai-task-staging
+data:
+  REDIS_STREAM: task_stream
+  REDIS_CONSUMER_GROUP: workers
+  REDIS_CONSUMER_NAME: api
+  JWT_EXPIRES_IN: 7d
